@@ -1,16 +1,36 @@
-## Hi there 👋
+Hi, I'm Subashree.V 👋
 
-<!--
-**20524uaic010-pixel/20524uaic010-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI  Student
 
-Here are some ideas to get you started:
+PROFILE 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻Technical Skills
+
+Python
+Artificial Intelligence
+Machine Learning
+Deep Learning
+Google Colab
+
+📚Practical Programs
+
+1.HILL CLIMBING PROBLEM
+2.NAIVE BAYES CLASSIFIER
+3.MISSIONARIES AND CANNIBALS PROBLEM
+4.8 QUEENS PROBLEM
+5.A * ALGORITHM
+6.BREADTH FIRST SEARCH[BFS]
+7.DEPTH FIRST SEARCH[DFS]
+8.FORWARD CHAINING AND BACKWARD CHAINING
+9.MINIMAX ALGORITHM FOR GAME PLAYING
+10.K-MEANS CLUSTERING ALGORITHM
+
+
+🎯 Current Goals
+
+Improving Python programming skills.
+Learning AI and Machine Learning.
+Building practical projects.
+
+📫 Connect With Me
+ GitHub: [https://github.com/20524uaic010-pixel](https://github.com/20524uaic010-pixel)
